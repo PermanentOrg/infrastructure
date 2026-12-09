@@ -747,7 +747,7 @@ resource "kubernetes_persistent_volume_claim" "archivematica_dev_staging_data_pv
     access_modes = ["ReadWriteOnce"]
     resources {
       requests = {
-        storage = "2Gi"
+        storage = "16Gi"
       }
     }
 
